@@ -1,0 +1,7 @@
+[
+  {
+    "tipo": "JSON_MALFORMADO",
+    "mensaje": "Respuesta no es JSON valido: Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON",
+    "timestamp": "2026-07-17T14:05:39.154Z"
+  }
+]
